@@ -1,6 +1,5 @@
-# MarketPulse — real-time market data platform on GCP
+# MarketPulse
 
-Streaming + batch data platform: live exchange trades → exact 1-minute candles,
-daily FX & macro enrichment, dbt models, data quality monitoring, Power BI.
+Market data platform on GCP: live exchange trades aggregated into 1-minute candles, daily FX and macro enrichment, dbt models, data quality checks and a Power BI report.
 
-🚧 Work in progress.
+Work in progress.
